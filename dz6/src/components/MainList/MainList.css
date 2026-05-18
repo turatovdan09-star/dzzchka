@@ -1,0 +1,54 @@
+.main-list {
+  padding: 30px;
+}
+
+.post-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.post-form input {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font: inherit;
+}
+
+button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background: var(--accent);
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message {
+  color: #e11d48;
+}
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.post {
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  text-align: left;
+  background: var(--bg);
+}
+
+.post button {
+  margin-top: 10px;
+  background: #e11d48;
+}
+
